@@ -1,0 +1,87 @@
+.h{
+    height: 55px;
+    width: 250px;
+    border-radius:20%;
+    background-color: aliceblue;
+    margin-left:30%;
+    margin-top: 15%;
+    animation: slide 0.18s infinite ease-in-out;
+    position:absolute;
+    border-bottom: 2px solid white;
+    
+    
+}
+.g{
+    height: 55px;
+    width: 250px;
+    border-radius:20%;
+    background-color: aliceblue;
+    margin-left:50%;
+    margin-top: 15%;
+    animation: slide 0.18s infinite ease-in-out;
+    position:absolute;
+    border-bottom: 2px solid white;
+    
+    
+}
+#{
+    height:100%;
+    width:20%;
+    position:absolute;
+    margin-left: 50%;
+    background-color: rgb(18, 18, 18);
+    transform: translate(-50%);
+    border-radius:20%;
+    animation: glide 2s infinite ease-in-out;
+}
+#{
+    height:100%;
+    width:20%;
+    position:absolute;
+    margin-left: 50%;
+    background-color: rgb(6, 6, 6);
+    transform: translate(-50%);
+    border-radius:20%;
+    animation: glide 2s infinite ease-in-out;
+}
+#hh{
+    height: 75px;
+    width: 75px;
+    position: absolute;
+    margin-top: 27%;
+    margin-left: 45.5%;
+    border-radius: 50%;
+    animation: slide 0.2s infinite ease-in;
+}
+
+@keyframes slide { 
+    
+    0%{
+        background-color: rgb(242, 8, 8);
+    }
+    50%{
+        background-color: rgb(25, 24, 24);
+    }
+     100%{
+        background-color:rgb(55, 8, 240);
+     }
+}
+@keyframes glide{
+    20%{
+        transform: translateX(0px);
+    }
+    60%{
+        transform: translateX(90%);
+    }
+    90%{
+        transform: translateX(-180%);
+    }
+}
+@keyframes kite{
+    from{
+        transform:rotate(0deg);
+    }
+    to {
+        transform:rotate(360deg);
+    }
+}

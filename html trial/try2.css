@@ -1,0 +1,50 @@
+.parent{
+     display:flex;
+    
+    flex-wrap: wrap;
+
+    
+    
+   
+
+}
+.child1{
+    height: 100px;
+    width: 200px;
+    background-color: aqua;
+    border: 2px solid black;
+    
+
+}
+.child2{
+    height: 100px;
+    width: 200px;
+    background-color: rgb(59, 15, 238);
+    border: 2px solid black;
+
+}
+.child4{
+    height: 100px;
+    width: 200px;
+    background-color: rgb(241, 20, 20);
+    border: 2px solid black;
+
+
+}
+.child3{
+    height: 100px;
+    width: 100px;
+    background-color: rgba(13, 251, 92, 0.611);
+    border: 2px solid black;
+    
+
+}
+  ::after {
+            content: "";
+            height:100px;
+            width: 100%;
+            position: absolute;
+            top:0px;
+            left:0;
+            background-image: linear-gradient(to right, #0e0e0e, transparent,transparent,transparent,#0e0e0e);
+        }

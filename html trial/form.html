@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <Title>Form for the Input</Title>
+        <title>Form2</title>
+        <title>Form3</title>
+
+    </head>
+    <body>
+        <form action="/submit" target="_parent">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required >
+            
+            <br>
+            <label>Favourite Sports:</label>
+            <input type="radio" id="cricket" name="fav_language" value="Cricket" required>
+            <label for="cricket">Cricket</label>
+            <input type="radio" id="Football" name="fav_language" value="Football" required >
+            <label for="football">Football</label>
+            <input type="radio" id="Basketball" name="fav_language" value="Basketball">
+            <label for="basketball">Basketball</label>
+        </form> 
+        <form action="submit" target="_self">
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" name="fname" required><br>
+            <label for="lname">Last name:</label>
+            <input type="text" id="lname" name="lname" required>
+            <br>
+        
+            <Label>Choose What You Have</Label><br>
+            <input type="checkbox" id="vehicle1" name="vehcile1" value="Bike">
+            <label for="vehicle1">I have a Bike</label>
+            <input type="checkbox" id="vehicle2" name="vehicle2" value="Car">
+            <label for="vehicle2" >I Have a Car</label><br>
+            <input type="submit" value="Submit">
+
+        </form>
+    </body>
+</html>

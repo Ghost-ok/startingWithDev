@@ -1,0 +1,108 @@
+
+#h{
+    height: 70px;
+    width: 100%;
+    background-color: black;
+    
+}
+#k{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    color: white;
+    font-size: xx-large;
+    padding-top: 18px;
+}
+#l{
+    width: 98.75%;
+    height: 50px;
+    background-color: rgb(206, 199, 199);
+    position: absolute;
+    border: 2px solid rgb(177, 176, 176);
+}
+#j{
+    font-size: larger;
+    text-align: center;
+    word-spacing: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#kl{
+    height:109.617%;
+    width:240px;
+    background-color: rgb(202, 195, 195);
+    position:absolute;
+    top: 155px;
+    box-sizing: border-box;
+    padding: 20px;
+    
+}
+#hh{
+ color: rgb(123, 122, 122);
+ padding-bottom: 10px; border-bottom: 2px dashed rgb(183, 179, 179);
+ 
+}
+#kk{
+ color: rgb(123, 122, 122);
+ padding-bottom: 10px; border-bottom: 2px dashed rgb(183, 179, 179);
+}
+#pp{
+ color: rgb(123, 122, 122);
+padding-bottom: 10px; border-bottom: 2px dashed rgb(183, 179, 179);
+
+}
+#ll{
+ color: rgb(123, 122, 122);
+}
+#hj{
+    position:end ;
+    height: 100%;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: white;
+    display: flex;
+    align-items:center;
+    gap:15px;
+    padding-left:375px;
+    padding-top: 135px;
+    flex-wrap: wrap;
+
+}
+#f{
+    width: 325px;
+    height: 450px;
+    background-image: url(https://imgs.search.brave.com/aTrE6T1BaVLp_j_EPosYghgc0qVxJRGr5ZGQGaH6PU8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTA0/NTg4MDk4OC9waG90/by9jb2ZmZWUtYXJ0/LWluLWN1cC1jbG9z/ZXVwLW9mLWhhbmRz/LW1ha2luZy1sYXR0/ZS1hcnQuanBnP3M9/NjEyeDYxMiZ3PTAm/az0yMCZjPWRzUU0y/alV3LW96OEN0YVpZ/UGlDMGRMOXVvT0lI/NVo4NmlILVVsVHhZ/czA9);
+    background-size: cover;
+    background-position:center;
+}
+#fh{
+    width: 325px;
+    height: 450px;
+    background-image: url(https://imgs.search.brave.com/ot4E4tt8SaXAUV3_5IxjkoiEbpwE5zECPgPCXX1EklM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vcGhvdG9z/L2ZyZXNoLWhvdC1j/b2ZmZWUtaW4tdGhl/LW1vcm5pbmctcGlj/dHVyZS1pZDgxNDQw/ODAwMj9rPTIwJm09/ODE0NDA4MDAyJnM9/NjEyeDYxMiZ3PTAm/aD1PcXFLb0tfam0z/Tk91VlplSnZ1SjI4/cXNPak8tOUJpTEls/ajFrVU9FWEs4PQ);
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}
+#fk{
+    width: 325px;
+    height:450px;
+    background-image: url(https://imgs.search.brave.com/I8prcBnrzjfot3iuoZ_89cWmEt0OATC5bkmB3l9_yAI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/Y3JlYXRlLnZpc3Rh/LmNvbS9hcGkvbWVk/aWEvc21hbGwvMzQ0/MDc0ODQ4L3N0b2Nr/LXBob3RvLXRvcC12/aWV3LWZyZXNoLXJv/YXN0ZWQtY29mZmVl/LWJlYW5zLWZpbHRl/ci1ob2xkZXItZ3Jv/dW5kLWNvZmZlZQ);
+    background-size:contain;
+    background-position: center;
+}
+#kj{
+    position: absolute;
+    margin-top: 75px;
+    margin-left:270px;
+}
+#o{ 
+
+    padding-left: 250px;
+}
+#vc{
+    height: 50px;
+    width: 100%;
+    color:white;
+    background-color: black;
+    text-align: center;
+    padding-top:4px;
+}
